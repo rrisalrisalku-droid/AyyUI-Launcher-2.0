@@ -1,0 +1,29 @@
+AYYUI LAUNCHER 2.0
+
+FITUR:
+- Home launcher Android
+- Jam dan tanggal
+- Daftar aplikasi yang terpasang
+- Pencarian aplikasi
+- Favorit hingga 5 aplikasi (tekan lama ikon)
+- Tema terang/gelap
+- Pintasan memilih wallpaper sistem
+- Pintasan pengaturan Home default
+- Target perangkat ringan, min Android 6.0; targetSdk 32 agar kompatibel dengan Android 12.
+
+MEMBUAT APK TANPA KOMPUTER (GitHub Actions):
+1. Ekstrak ZIP ini.
+2. Buat akun/login GitHub lewat browser HP.
+3. Buat repository baru bernama AyyUI-Launcher.
+4. Upload seluruh isi folder proyek (termasuk folder .github) ke repository.
+5. Buka tab Actions, izinkan workflow jika diminta.
+6. Pilih "Build AyyUI APK" lalu Run workflow.
+7. Setelah selesai, buka hasil workflow dan unduh artifact "AyyUI-Launcher-debug".
+8. Ekstrak artifact, lalu pasang app-debug.apk di HP. Android mungkin meminta izin instal aplikasi dari sumber tersebut.
+
+CATATAN JUJUR:
+- Paket ini adalah source project, bukan APK siap instal.
+- APK belum dibangun atau diuji di perangkat fisik.
+- Build cloud memerlukan akun GitHub dan koneksi internet.
+- Widget Android pihak ketiga, gesture lanjutan, dan backup layout belum tersedia.
+- Aplikasi dapat dipilih sebagai Home app melalui Pengaturan Android.
